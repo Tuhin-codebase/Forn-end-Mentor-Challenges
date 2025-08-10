@@ -1,0 +1,261 @@
+*,::after, ::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: monospace; */
+}
+
+body{
+    /* background-color: #0c082bff; */
+    height: 100vh;
+    color: #FFf;
+    display: flex;
+    justify-content: center;
+    background-image:url('./image/pattern-lines.svg') ,url('./image/background-desktop.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+
+
+.container{
+    width: 500px;
+}
+
+.img-logo-div{
+    margin-top: 1rem;
+    text-align: center;
+}
+
+#title {
+    font-family: monospace;
+    margin-top: 2rem;
+    text-align:center;
+    font-size : 1.3rem;
+}
+
+#title span{
+    font-size: 13px;
+    margin-top: 0.7rem;
+    display: inline-block;
+    color: rgb(121, 120, 131);
+    margin-bottom: 1.5rem;
+}
+
+.from{
+    display: block;
+    width: 370px;
+    margin: auto;
+}
+
+#avator{
+    display: block;
+    width: 100%;
+}
+
+#avator-label {
+    font-family: monospace;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    color: rgb(121, 120, 131);
+}
+
+#avator{
+    height: 6rem;
+    border-radius: 0.5rem;
+    padding: 3px;
+    border: 2px dashed  rgb(121, 120, 131);
+    background-color: #ffffff2a;
+    outline: none;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   margin-bottom: 10px;
+}
+.avatorimg{
+    margin-bottom: 17px;;
+}
+
+#avator:hover{
+    cursor: pointer;
+}
+.avator-button span {
+    background-color: rgba(109, 108, 114, 0.468);
+    padding: 3px;
+    border-radius: 4px;
+}
+.avator-button span:hover{
+    text-decoration: underline;
+}
+
+.avator-title{
+    color: #4b486aff;
+    margin-bottom: 10px;
+}
+
+
+
+#avator-img{
+    margin-top: 3px;
+    display: block;
+    width: 35px;
+    border-radius: 0.3rem;
+    margin-bottom: 15px;
+}
+
+.from label{
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #4b486aff;
+     font-size: 18px;
+}
+.from input{
+    width: 100%;
+    display: block;
+    margin-bottom: 5px;
+    height: 35px;
+    background-color: rgba(255, 254, 255, 0.248);
+    outline: none;
+    border: 2px solid #9f8f8f;
+    border-radius: 5px;
+    color: #FFF;
+    font-size: 18px;
+}
+.from input:hover{
+    cursor: pointer;
+    background-color: rgba(80, 80, 91, 0.429);
+}
+.from input:focus{
+    outline: 2px solid #827b7b;
+    outline-offset: 4px ;
+}
+
+#btn-from{
+    margin-top: 15px;
+    width: 100%;
+    padding: 3px 10px;
+    font-size: 18px;
+    background-color: #f37362ff ;
+    border-radius: 6px;
+    outline: 1px solid #8d8686;
+    outline-offset: 3px;
+}
+
+.container {
+    display: block;
+}
+
+#comSpan{
+    width: 39%;
+}
+.complateDiv{
+    display: none;
+}
+.pattern {
+    margin-top: 4rem;
+    width: 87%;
+    height: 37%;
+    background-image: url('./image/pattern-ticket.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    padding: 1rem;
+    gap: 24%;
+    position: relative;
+}
+#colorid {
+    position: absolute;
+    right: 2%;
+    top: 48%;
+    font-size: 25px;
+    color: #bab0b0;
+    transform: rotate(89deg);
+}
+#comAvarotImg{
+    display: flex;
+    gap: 2%;
+}
+
+#pattern{
+    margin-top: 4rem;
+}
+.drag-darp{
+    color: #675a5a;
+}
+.background-images{
+    width: 50%;
+    height: 50%;
+    background-image: url('./image/pattern-squiggly-line-bottom-desktop.svg');
+    background-repeat: no-repeat;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.background--imgage-2 {
+    width: 28%;
+    height: 50%;
+    background-image: url('./image/pattern-squiggly-line-top.svg');
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 66px;
+    right: 0;
+}
+
+.background--imgage-3 {
+    width: 179px;
+    height: 114px;
+    background-image: url('./image/pattern-circle.svg');
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 45%;
+    right: 23%;
+}
+
+@media only screen and ( max-width:390px) {
+.complateDiv{
+    padding: 1rem;
+}
+.pattern{
+    width: 100%;
+    height: 28%;
+}
+.background-images {
+    background-image: url('./image/pattern-squiggly-line-bottom-mobile-tablet.svg');
+    width: 117%;
+    height: 41%;
+    position: absolute;
+    bottom: 1px;
+    left: -73px;
+    opacity: 0.8;
+    z-index: -2;
+}
+
+.background--imgage-2 {
+    background-image: url('./image/pattern-squiggly-line-top.svg');
+    width: 98%;
+    height: 31%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    opacity: 0.8;
+    z-index: -2;
+}
+
+#title span {
+    width:95%;
+    font-size:18px;
+}
+
+#title h2 {
+    width: 99%;
+    font-size: 25px;
+}
+}
